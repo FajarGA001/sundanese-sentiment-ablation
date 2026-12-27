@@ -1,0 +1,155 @@
+id,text,label,pred,n_token,oov,salah
+177,"Gianyar nampi bantosan sosial 2018 mangrup rp 44, 9 milyar",neutral,negative,11,0.36363636363636365,True
+834,"Sonten rerencangan, ayeuna nuju dilakukeun pemeliharaan ku kituna aplikasi teu tiasa diakses.",neutral,negative,14,0.14285714285714285,True
+464,Kebun raya bogor tiasa dijadikeun salah sahiji tujuan destinasi wisata,neutral,negative,10,0.1,True
+254,"The peak tempatna caket Lembang, dataran tinggi anu tiis di Bandung sareng lokasi anu sae pisan tapi jalan pikeun ngahontal tempat ieu kalangkung ku tikungan anu tajam sareng terjal, henteu disarankeun pikeun nyetir keur hujan sareng ti wengi. Di the peak aya restoran anu pamandangan kota Bandung anu endah ti bukit, harga tuangeun awis pisan sareng teu cocog.",negative,positive,63,0.1111111111111111,True
+477,Seueur perkawis nu tiasa arurang lakukeun kanggo ngeusi waktos luang.,neutral,negative,11,0.2727272727272727,True
+87,"Anyar jeung ayaan, 5 sekat pituangeun kotak emam yooyee kotak bekel anti bocor 590",neutral,positive,15,0.5333333333333333,True
+462,"Teu ngarti euy kunaon resto ieu calik dina peringkat 12 ti 1800an resto nu aya di jakarta. Pangaosna awis! Lokasina nyumput, sareng rasa tuangeunna oge biasa wae. Tong percanten teuing ku review anu nyesatkeun.",negative,positive,39,0.1282051282051282,True
+500,Ledakan dina protes di Afghanistan nelasan 68 jalma,neutral,positive,8,0.625,True
+979,Akses ka dusun bambu tiasa dijajap kira-kira dina waktos 1 - 2 jam nganggo mobil sorangan. Nganjang ka dusun bambu diusahakeun dina sonten kusabab arurang tiasa ningal jelas pamandangan nu aya sareng waktos nu pas kanggo tuang wengi.,neutral,positive,42,0.07142857142857142,True
+62,"Tuangeun raos sami sapertos xo suki nu sanes. Mung sanajan hari libur besar sapertos lebaran ieu teu berarti seuri na oge libur sareng mesem minum, jeung nu sanes kedah mesen sababaraha kali. Tulung dijagaan kapuasan palanggan na. Hatur nuhun.",negative,positive,44,0.2727272727272727,True
+292,Balik deui aktipkeun paket data Indosat sabab tiasa ngakses YouTube unlimited.,neutral,negative,12,0.25,True
+40,Abdi nembe pisan patepang rerencangan abdi nu didamel di trans tv,neutral,positive,11,0.09090909090909091,True
+548,"Sakumaha biasana urang sok milarian kuliner anu beda ti anu sanes, meunang weh urang ieu tempat nyaeta the resaurant padma hotel. Urang mesen menu nu aya. Aya nu ti Indonesia, Eropa jeung Cina, tetela kabeh masakanna teh ngeunah kabeh.",positive,negative,45,0.044444444444444446,True
+356,Nya eta nu matak nyieun abdi keuheul. Ieu sanes kalepatan si pelamar mung jelas 100% kalepatan pihak nu di luhur nu duka kumaha cara maranehna koordinasi. Nyeseug abdi eta sanajan ieu kasus rerencangan abdi nu di lampung.,negative,positive,41,0.12195121951219512,True
+661,"Dina ajang piala dunia 2018 engke, telkomsel nyandak bagian janten nu ngadukung siaran resmi dina perhelatan sepak bola dunya eta.",neutral,positive,22,0.45454545454545453,True
+146,Anjeunna biasa ngagaleuh tisu paseo,neutral,negative,5,0.4,True
+971,"Sareng sawaktos anjeunna sumping, beuki reksak weh ieu acara. Geleuh pisan urang ka si eta, nyaan! Punten yaah urang henteu resep pisan ka si eta.",negative,positive,30,0.1,True
+333,"Arurang aya acara tuang wengi waktos eta, es krimna teu dipisah ti espresso jadi teu tiasa ngacampur numutkeun selera didinya. Salmon steakna oge kirang seger, kulit salmonna heuras, katingalina lami di kulkas atawa freezer. Padahal eta menu utama nu kuduna raos.",negative,positive,47,0.14893617021276595,True
+772,"Nyobian kanggo buka puasa di dieu. Ku pangaos nu kagolong awis di antara hotel berbintang sakelasna, rasa nu ditawiskeun nguciwakeun pisan. Pastana hambar, tuangeun nu sanes oge hambar. Beda pisan sareng nu biasa ditawiskeun. Sareng pelayananna oge kirang profesional sawaktos ngalakukeun pembayaran ngaggo kartu keredit.",negative,positive,52,0.11538461538461539,True
+415,"Urang ge lieur euy, nu ngadukung tokoh eta hampir sadayana satipe tiasana ngan maki-maki, fitnah, kecap-kecap kasar, nyebarkeun isu wadul, ngutamakeun emosi, akal sehat teu kantos dianggo.",negative,positive,38,0.2631578947368421,True
+175,Nadia milarian kameja kanggo adina di uniqlo,neutral,negative,7,0.5714285714285714,True
+107,"101 dalmatians: The series nyaeta animasi tipi nu dihasilkeun ku tipi disney animation, digawe bareng jeung jumbo pictures",neutral,positive,20,0.5,True
+28,Kantor penghubung korsel - korut dibuka minggu ieu,neutral,negative,8,0.5,True
+959,Babagi berkah sareung sinde! Kengengkeun 50 paket umroh unggal meser minimal rp 15.000 di alfamart.,neutral,negative,19,0.21052631578947367,True
+100,"Meser kaos, topi atanapi arloji di toko monoton roomstore tiasa ngagunakeun aplikasi dina telepon seluler boskuh.",neutral,negative,18,0.3888888888888889,True
+288,"Aplikasi google maps mangpaat pisan, kuring sugema ngagunakeunana!",positive,negative,10,0.5,True
+667,"Kanggo minggon wengi di ditu pasangan dipasihan tempat nu teu merenah, kusabab sawaktos jalmi liwat di ditu tempat arurang aroyag, leuwih tepatna mirip sapertos warung sisi jalan. Teu saluyu ku pangaos tuangeun nu disayogikeun, sakuduna pasangan oge dipasihan tempat nu sae sanes sembarang narima tamu sareng nenden di tempat sapertos eta.",negative,positive,56,0.05357142857142857,True
+171,Olahraga di waktos wengi tiasa janten pilihan pikeun ngeusian waktos luang.,neutral,positive,12,0.16666666666666666,True
+633,Restoran seafood. Menu spesialna keyeup nu diemam sareng kulitna. Kanggo abdi kirang raos. Kulitna keneh rada heuras. Palayananna biasa-biasa wae.,negative,positive,27,0.18518518518518517,True
+818,"Kanggo daerah banda aceh sareng sekitarna lancar keneh, teu aya gangguan sama sakali.",neutral,negative,15,0.26666666666666666,True
+371,Emosi ku gojek nu nyawasar wae mung bade ka bumi abdi.,negative,neutral,12,0.08333333333333333,True
+745,"Tos sasasih langkung teu tuang indomie, sakalina  tuang langsung ngadameul dua porsi indomie goreng jumbo.",neutral,positive,17,0.11764705882352941,True
+163,"Tempatna rada unik, rasa tuangeunana standar, menu anu ditawarkeunana oge biasa, namun anu resep mah tempat sareng kaunikanana, nyaeta nyauran palayanna ku nakol kentongan,. Kuring indit ka dinya waktos peuting, katambah hujan, hawa rada tiis kana tulang, sempet ngantosan sakitar 15 menit ngarah tiasa kenging tempat, kusabab eta blok pinuh dina waktos eta. Disarankeun upami bade kadinya sonten-sonten.",neutral,positive,72,0.125,True
+584,"Dina Pilkada 2018, Polri diajak ngaronjatkeun kaamanan di sabudeureun TPS.",neutral,negative,12,0.3333333333333333,True
+918,Kamari Dian meser calana  anyar lewat aplikasi lazad.,neutral,negative,9,0.4444444444444444,True
+711,"Sawaktos mimiti ka dinya, meja-meja rek lusuh sareng oge menu tuangeun nu teu kitu rupi-rupi. Mung pangaosna teu tiasa disebat mirah, kusabab salangkungna ku pangaos-pangaos sakitu tiasa dapet nu leuwih sae. Utamina sawaktos abdi ka cai, kotor pisan sareng bau teu ngeunah.",negative,positive,54,0.07407407407407407,True
+721,"Kaleueutan naon sih naha cara ngaleueutna aheung, rasana ge aheung deui",negative,positive,12,0.3333333333333333,True
+580,"Kaping 12 februari ulang taun kabogoh kuring, kuring ngajak dahar di restoran nu kawentar di Surabaya. Abdi hoyong masihan kado ulang taun sareng tuangeun anu sae di dinya. Tapi. Waktos eta kuring dugi kira kira tabuh satengah 3. Tempatna pinuh jadi urang kudu antosan. Daptar antosan dina waktos eta ngeunaan 4 meja.",neutral,positive,59,0.06779661016949153,True
+427,Calon-calon pamingpin negeri ieu cekap kiat nyiapkeun strategi kanggo kameunanganna.,neutral,negative,13,0.07692307692307693,True
+61,Rai abdi nuju nongton harry potter di trans tv,neutral,positive,9,0.4444444444444444,True
+399,Mana taring kpk? Kasus ecek-ecek puluhan juta anjeun nangkeup nepi ka liat sireum oge! Waras anjeun kpk?,negative,positive,22,0.36363636363636365,True
+956,"Abdi nganjangan restoran ieu kanggo tuang wengi sareng rerencangan. Abdi mesen stik hayam nu seleresna abdi hilap namina. Rasana basahan pisan, hambar. Hayamna tebel sareng karaos teuas jeung kering pisan. Teu aya nu istimewa.",negative,positive,40,0.15,True
+31,Arurang pan silih teu resep ti 4 tahun kamari. ,negative,neutral,10,0.0,True
+82,Bapa biasana nganggo semir sepatu kiwi,neutral,negative,6,0.5,True
+271,"Nuju rapat di hotel Sensa, abdi mesen batagor riri nganggo aplikasi gofood / gojek. Pesenan sumping dina waktos anu teu lami sabab tetela yen bungkus batagor sareng siomay parantos dikemas dina plastik vakum. Hargi anu didaptarkeun dina aplikasi gojek / gojek henteu kalebet pajak 10%.",positive,negative,50,0.14,True
+80,"Telekomunikasi sanes pikeun kota besar hungkul, tapi oge nyampe ka daerah pelosok sareng perbatasan negara cc: Telkomsel",neutral,positive,19,0.2631578947368421,True
+106,Kuduna mah waktu sare teh sahenteuna lima jam.,neutral,negative,9,0.0,True
+96,"Tos ical handphone xiaomi redmi note 5 warna gold 64 / 4 di daerah duri selatan, jembatan lima, tambora, jakarta barat.",neutral,positive,25,0.24,True
+21,Abdi teu kuciwa ka produk apple,positive,negative,6,0.16666666666666666,True
+206,"Eta Indomie jeung mangkokna geus kukurilingan, papisah deui eusi sareung wadahna.",neutral,negative,13,0.3076923076923077,True
+725,Arurang ka kafe ieu kanggo tuang surabi. Surabina kanggo arurang mah kendeul teuing ti bagian tengahna. Seueur pisan pilihan topping surabi dugika lieur milihna ge. Epekteh pangaosna langkung awis ti warunh setiabudi.  Kuciwa.,negative,positive,38,0.10526315789473684,True
+69,"Ririuangan antara pihak bank bri, bpbat sungai gelam - jambi, sareng pokdakan nu aya di desa pudak. pikeun ngariungkeun bentuk nyalurkeun dana csr ti bank bri.",neutral,positive,30,0.4,True
+600,"Kusabab kartu oktrip ayeuna nyaeta ti bni, sangkan eusi ulang tiasa dilakukeun di mitra-mitra nu kerjasama sareng bni.",neutral,positive,22,0.18181818181818182,True
+185,Kasabehan sih alus. Pagawena oge marahmay. Jeung pamandanganana sae. Namung tuangeunana awis teuing. Awis pisan geuningan. Dompetna kedah kandel.,negative,positive,25,0.2,True
+74,Ieu teh sop stengkel pangraosna di aceh tamiang.,positive,negative,9,0.3333333333333333,True
+434,Kanggo kakak admin punten doooooonk waler pesan langsung abdi,neutral,positive,9,0.2222222222222222,True
+195,"Kuring sumping ka restoran sapulidi ieu kusabab direkomendasikeun ti internet yen kuring kantos maca yen pamandanganna sae pisan sareng tempat tuang pas di sawah anu ngajantenkeun kuring hoyong sumping ka tempat ieu. Namung pas kuring sumping sadayana robih janten goreng, mimitian ti tempat parkir anu tiasa disebatkeun aya, jalan aksesna reksak sareng ruang aksesna alit.",negative,positive,59,0.0847457627118644,True
+847,"Pelayanna someah. Sok nyieun hayang datang deui. Kabeneran oge sok ngendong di dieu, hotelna bersih jeung pemandanganna ti kamar hotel alus.",positive,negative,25,0.04,True
+429,Bca nuju ngayakeun acara patepang taun sareng nguleman sadaya karyawanna kanggo ngiringan acara eta.,neutral,positive,15,0.13333333333333333,True
+273,Warta na henteu kualitas luhur sareng teu atikan pisan. Pinuh ku kapentingan sareng pencitraan,negative,positive,15,0.2,True
+819,Tong liwatkeun diskon langsung nika Rp 10 juta di dieu!,neutral,positive,11,0.09090909090909091,True
+81,Pt kami sareng 12 bank tos nandatanganan biayaaneun lrt jabodebek,neutral,positive,10,0.4,True
+638,"Nembe uninga perkawis tempat ieu ti rerencangan, sawaktos arurang sumping pangunjungna teu pati seueur, janten arurang milik kanggo calik dina lantai dua sabari nganikmatan pamandangan di luar. Wengi eta nuju aya partunjukan musik, abdi kirang uninga upami pertunjukan musik ieu aya unggal dinten atawa henteu.",neutral,positive,50,0.1,True
+563,Abdi hoyong meser 20 tiket pertandingan Persebaya vs Arema isukan.,neutral,negative,11,0.45454545454545453,True
+3,"Pamajikan kuring teu kitu resep ramen, ayeuna anjeunna nyarios raos jeung gurih. Anjeunna kalahkah ngagaleuh deui keur nyalira saatos nyobian pesenan nu kuring. ",positive,negative,26,0.038461538461538464,True
+103,"Tempatna ngenaheun. Raos deui. Pangaosna teu awis teuing. Embena henteu bau. Pokona mah, disarankeun pikeun anu resep kuliner daging kambing.",positive,negative,26,0.15384615384615385,True
+945,"Salah sahiji restoran seafood pangalusna di kota ieu. Kedahna sumping dina dinten pere sabtu, kepiting keneh sae nembe sumping. Pangaos bersaing, teu mirah benerna mung teu kaawisan da.",positive,negative,33,0.12121212121212122,True
+446,Kue patepang taun spesial nganggo endog sapiring ditambihan mozzarella kanggo anjeun,neutral,positive,11,0.09090909090909091,True
+919,Rupi-rupi macam inuman seger aya ti mimiti jus buah nepi rupi-rupi teh.,neutral,positive,17,0.058823529411764705,True
+241,"Kuring nembe ngagentos kartu anu rusak, tetep henteu aya sinyal.",neutral,negative,12,0.08333333333333333,True
+405,Jauhan narkoba nyaeta salah sahiji cara nu tiasa dianggo kanggo ningkatkeun kualitas anak bangsa.,neutral,negative,15,0.26666666666666666,True
+499,"Nganggo konci duplikat, bank bri dina pusat kota dibobol maling, artos rp 1 miliar leungit.",neutral,negative,18,0.2777777777777778,True
+866,"Hai angga, jang panerbitan tiket parubahan jadwal sakuduna ngalakukeun pembayaran heula nya.",neutral,negative,14,0.21428571428571427,True
+445,Raka pameget abdi ngicalan iphone 8 kanggo meser ps5,neutral,positive,9,0.2222222222222222,True
+39,"Keur pangecekan layanan mandiri nu di verifikasi ku visa vbv, teu tiasa nganggo layanan mandiri call 14000, mung tiasana nganggo email sareng kantor cabang bank mandiri. ",neutral,negative,29,0.1724137931034483,True
+349,Tempat ieu teu cocog kanggo kulawargi nu nyandak budak balita. Jalanan curam pisan. Kanggo anjungan poto di luar ge mung hungkul tiasa diisi maksimal 10 urang mung masih keneh seueur nu maksa tumpak kanggo berpoto.,negative,positive,38,0.13157894736842105,True
+575,Kantos percanten yen body lotion citra ngajantenkeun bulu tambih loba,neutral,negative,10,0.3,True
+408,Macet di mana-mana upami nuju liburan,negative,neutral,8,0.0,True
+135,"Punten wartosan detil kronologi, pulsa awal sareng akhir sareng nyebatkeun timna nya kak, tim bakal mariksa transaksi panggunaan pulsana",neutral,positive,21,0.2857142857142857,True
+95,Pikeun aranjeun nu milarian resto tur suasana nu romantis teu salah mung ka dieu wae. Sareng mung rendah anjeun pas-pasan mesen weh menu nu ringan. Tong terkecoh ku gambar di buku menu mung teu hoyong nyesel. Menu suki na leuwih raos mung sigana bade naon tebih-tebih bermacet ria ka dieu milarian eta hungkul. Di kota leuwih afdol sigana. Pemandangan jogja pas wengi na memegang.,negative,positive,74,0.13513513513513514,True
+517,Hasil quick count dibewarakeun beda sareung hasil survey nu ngajanteunkeun kuring taros-tumaros.,negative,neutral,15,0.2,True
+890,"Pangabisa mahaman aosan tiap jalmi teh beda-beda, aya nu sakali maos tos paham, aya oge nu butuh berkali-kali maos heula karak paham.",neutral,positive,29,0.27586206896551724,True
+900,Mangga dikintunkeun deui tagihan abdi sasih kamari.,neutral,negative,8,0.125,True
+761,"Upami ditingali tingali mah, sandiaga uno sareung nadien makarim teh mirip nya.",neutral,positive,14,0.2857142857142857,True
+29,"Pajak, kak, bade nyungkeun nomor efin, sateuacanna tos aktifasi, mung hilap password akun djponline,",neutral,positive,19,0.21052631578947367,True
+567,Sate kambing H. Ihsan lumayan kasohor di Tegal. Upami anjeun teu tiasa nganjang ka lokasi pusatna. Anjeun tiasa oge nimu sate kambing H Ihsan di sababaraha tempat tuang di kota Tegal.,neutral,positive,35,0.2857142857142857,True
+996,"Hotel ieu atos gadeug ti sajak tilu puluh taun anu kapeungkeur, sateuacan abdi lahir. Pangineupan kahiji di kota ieu. Ayeuna tos seeur ngadeug hotel di dieu.",neutral,positive,30,0.23333333333333334,True
+508,Nganggo laurier double nalika bade bobo sawaktos haid supados henteu bocor,neutral,negative,11,0.45454545454545453,True
+970,Nu ngalarang GBK dijantenkeun venue konser eta songong-songong teuing euy. Rumput di lapangan saha nu hoyong miara mung teu aya artos konser. Acan deui korsi nu osok diruksask supporter bal. Aduh.,negative,positive,37,0.3783783783783784,True
+792,"Angkat sareung kulawargi tuang wengi, hargina awis sareung rasana biasa wae.",negative,neutral,13,0.0,True
+249,"Wilujeng siang, biaya administrasi rek simpedes Rp 5.500, - / bulan. Hatur nuhun era",neutral,positive,19,0.15789473684210525,True
+864,Masihan bantenan ka korban bencana kanggo pencitraan percuma. Komo deui kanggo publikasi. Hampura pisan. Muak kuring.,negative,positive,20,0.25,True
+735,"Anjeunna ieu saha sih? Naha eusi warta anjeunna kabeh, lainna anjeunna mantan narapidana tea",negative,positive,16,0.1875,True
+452,Aplikasi bni mobile banking punten dibenerkeun perkawis bade aktivasi akun teu tiasa.,neutral,negative,13,0.15384615384615385,True
+235,Pupuhu dpr ngahargaan pilkada sakaligus anu lumangsung sacara damai.,neutral,negative,10,0.1,True
+860,Di indonesia pilihan merek telepon seluler kan langkung. Upami teu resep cara xiaomi ngajalankeun bisnisna nya tinggal milih merek nu sanes. Dibawa santai wae.,neutral,negative,27,0.14814814814814814,True
+121,"Kantos tuang di poolside hotel hilton? Henteu disarankeun pisan keur rasa sareng pangaosna. Tuangeunna kurang rasa, urang mawa 20 jalmi, sadayana kuciwa.",negative,positive,27,0.14814814814814814,True
+998,Kuleum nu ceukap unggal dinteunna tiasa ngadamel badan teu kacapean sareung seger nalika gugah ti enjing.,neutral,negative,17,0.23529411764705882,True
+220,"Wilujeng sonten ibu, perkawis produk perbankan bank mandiri naon anu tiasa abdi bantosan? Yogi",neutral,negative,16,0.1875,True
+754,"Pangaosna mahal teuing, padahal tuangeun nu diical tuangeun indonesia umumna. Padahal kanggo nikmatan tunageun sajenis di tempat nu sanes leuwih mirah. Nasi goreng wae di dieu awis pisan pisan! Keuheul.",negative,positive,35,0.05714285714285714,True
+183,Dina akun mycare abdi nu kablokir eta tos ditambihan ku abdi nomer im3 abdi anu anyar,neutral,negative,16,0.25,True
+583,120 pamilon anu lulus bakal dibagi jadi 4 kelas anu masing-masing 30 siswa.,neutral,negative,16,0.25,True
+73,Abdi tepang sareng anjeunna di asrama tempat arurang mondok sawaktos janten mahasiswa baheula. ,neutral,positive,14,0.07142857142857142,True
+528,Atlet ngora Indonesia milu dina Serpong Run 2018 pikeun acara uji coba,neutral,negative,12,0.4166666666666667,True
+503,"Penting jeung sebarkeun nagara nu keur gering, mun aparat jadi bangsat, nu bener disalahkeun jeung nu salah dibenerkeun",negative,positive,20,0.2,True
+756,Beus harapan jaya langkung mereunah dibandingkeun sareung nu sanesna mah.,positive,negative,11,0.2727272727272727,True
+823,"Percanten keneh ka omonganna? Anjeunna nu nutup rapet-rapet kabrobrokan sifatna, anjeunna oge nu muka tabir aibna.",negative,positive,21,0.3333333333333333,True
+223,"Kafe ieu, ngagaduhan cemilan anu pang hadena, tahu ti lumboenk sareng volkano risols namina. Sensasi unik tina panampilan anu sami ngajantenkeun hoyong deui hoyong deui, pikeun anu panasaran tiasa dicobian deh.",positive,negative,36,0.16666666666666666,True
+221,2018 kpk aya tekad mereskeun kasus e-ktp sareng blbi.,neutral,positive,12,0.16666666666666666,True
+975,Sedih pisan ningali laut nu ayeuna kotor dijantenkeun tempat miceun runtah sembarangan.,negative,positive,13,0.23076923076923078,True
+23,On the spot keur tayang di trans7.,neutral,negative,8,0.375,True
+511,"Leures pisan hayam gorengna gurih jeung nyieun abdi kacanduan, sambeulna lada nyieun sensasi daharna leuwih mantap jeung sangu haneut sareung es teh amis",positive,negative,24,0.08333333333333333,True
+841,Oke. Tos abdi kirim liwat pesan langsung,neutral,negative,8,0.125,True
+402,"Karicuhan nu kajadian panungtung debat kadua pilgub jabar dina 14 mei 2018 nu kaliwat, ngabulakarkeun silang pamadegan tina para kontestan debat.",neutral,negative,23,0.4782608695652174,True
+512,Isuk tadi hilap nyabut helm mang gojek saatos turun tina motor gara-gara ngudag beus,neutral,negative,16,0.4375,True
+295,"Cape ngantri, cape milarian korsi, cape diuk. Pikeun anu henteu gaduh waktos lami sareng anu parantos kalaparan, langkung sae henteu sumping ka dieu. Abdi sumping ka dieu nalika liburan Lebaran tuangeun di ruko di dieu oge rada awis sareng rasana standar.",negative,positive,47,0.02127659574468085,True
+8,Nyungkeun informasi daftar pangaos acuk nu diical.,neutral,negative,8,0.25,True
+5,"Tuangeunna raos jeung pamandanganna sae. Ngan kanu lawangwangi na kirang, janteu teu sadayana uningan aya lawangwangi didinya kajaba jalmi nu liwat.",positive,negative,24,0.16666666666666666,True
+799,Abdi ngamimitian usaha sareng teu kantos sieun gagal.,positive,negative,9,0.1111111111111111,True
+828,Kanggo terang promo-promo nu nuju lumangsung di tokopedia anjeun tiasa nyumpingan halaman ieu.,neutral,negative,16,0.0,True
+49,Nu poto sareng jalmi eta sanes rayina bang doni. Geuleuh ah poto sareng jalmi eta. ,negative,positive,17,0.29411764705882354,True
+987,"Hiji musibah kakara pisan nimpa kampung adat di Bajawa, Flores. Kahuruan ageung nu kajadian Total 27 ti 33 bumi adat nu aya seep dilalap seuneu sadaya sareng sagala carita jeung sejarahna.",neutral,positive,34,0.38235294117647056,True
+9,"Abdi sareng kulawargi tuang di tempat ieu kusabab salian menu utama batagor aya menu nu sanesna. Abdi ngan mesen 2 menu nu ahirna rengse sakitar 45 menit, eta ge atos sababaraha kali ku abdi ditaros. Tina segi rasa, aya sababaraha menu nu sateuacanna tos abdi cobian lumayan raos. Saran mah saacan mesen langkung sae ditaros heula kira-kira sabaraha lami nyieun menu nu dipesen. ",neutral,positive,71,0.04225352112676056,True
+189,"Abdi ti bali, kabeneran nuju liburan ka kota bandung, nuju caket kantor gubernur jawa barat alias caket gedung sate, urang disarankeun tuang di bancakan kusabab caket. Saatos lebet urang dipasihan piring tina kaleng anu henteu sae deui, katingalina siga anu keyeng. Tungtungna urang milih tuangeun anu dipikaresep, sareng ratusan laleur ngalayang dimana-mana kumargi urang parantos tuang. Raheut pisan",negative,positive,68,0.11764705882352941,True
+997,Tong hilap ngaleueut cai mineral 8--10 gelas saharina.,neutral,negative,12,0.25,True
+497,"Numpak grab, abangna nyarios nu kamari keuna baledog batu di jalan.Juanda sawaktos lebaran tetela murangkalih rerencanganna",neutral,negative,19,0.2631578947368421,True
+113,"Kuring salah sahiji jalma anu satia ka kampung daun ti saprak dibuka di tahun 2003 upami teu lepat, kualitas tuangeunana awalna sae, tapi kusabab beuki rame kadiekeunnana, tuangeun anu disajikeun henteu sapertos biasana sareng kadang palayanan katingalina teu paduli pisan, urang mesen sababaraha jinis tuangeun tapi anu datang atos tiis sareng heunteu pikaresepeun, saukur tempatna anu alus. ",positive,negative,63,0.1111111111111111,True
+651,Balanja di Giant diskon 20% ku kartu karedit bca.,neutral,negative,11,0.18181818181818182,True
+796,"Sumpah, nyesel pisan nyieun orderan liwat aplikasi ieu. Bisa-bisana e - ticket teu kaluar. Sareng proses konfirmna lami. Sateuacanna tos ngalaman hal nu hampir sami dina aplikasi sebelah, mung palayanna enggal pisan kersa dihaturan solusi. Teu kedah nepi telpon layanan palanggan 4 kali.",negative,positive,52,0.15384615384615385,True
+326,"Tos abdi kintun pesan langsungna, mangga geura dicek",neutral,positive,9,0.3333333333333333,True
+728,Galibna nu nganggo hak pilih di pamilihan gubernur teh tos nangtoskeun pilihan.,neutral,positive,13,0.23076923076923078,True
+222,Parantos ngantosan jne tetela anjeunna sumping enjing. Hayang kuring ambek,negative,neutral,11,0.0,True
+350,"Spotify ribet, sagala aya administrasi bulanan",negative,positive,7,0.5714285714285714,True
+439,"Jangkauan siarna punten dilegakeun, ku sabab seueur daerah nu teu acan tiasa nganikmatan siaran net. Hatur nuhun.",neutral,negative,20,0.2,True
+991,"Naha tiasa dicicingkeun bangunan luhureun wahangan, di jalan  ti rumah sakit ka Pasar  Ciroyom, aheung.",negative,positive,18,0.2222222222222222,True
+247,"Abdi ngiringan pasanggiri blog cinta rupiah bank Indonesia - net media sareng geus submit tulisan di 22 Desember 2017 kapungkur, tapi dugi ka ayeuna status tulisan kuring masih teu diterbitkeun. Punten panjelasannana.",neutral,negative,35,0.2857142857142857,True
+522,Loba baju jeung calana anu diical di Matahari Mall,neutral,negative,9,0.5555555555555556,True
+34,"Internet abdi pareum ngadadak, 1 imah nganggo simpati sadayana teu tiasa nyambung ka internet",neutral,negative,15,0.2,True
+988,Kaskus memangna sering masihan informasi anu menarik sareung pangayaran.,positive,negative,10,0.4,True
+510,"Numutkeun rekomendasi, kuring nyobian mie goreng spesial rasana numutkeun abdi mah biasa pisan sareng henteu cocog di letah",negative,positive,19,0.0,True
+115,Reueus pisan sih didinya mat. Ulah sok ngacaramahan sagala. Caramah anjeun mah sesat.,negative,positive,16,0.3125,True
+949,"Xiaomi, samsung, gumantung ka anjeun hoyong tipe naon sareung nyocogkeun acis nu anjeun gaduh, tataros weh  ka tempat nu ical hpna.",neutral,positive,25,0.16,True
+128,"Kusabab taman luncur dikurilingan ku tempat nongkrong nu merenah, kuring romaos moal waka kantos ngarasa bosen.",positive,negative,18,0.16666666666666666,True
+488,Abdi tos lapor ka email mandiricare.co.id,neutral,negative,10,0.4,True
+696,Abdi tos gadus kode akses sareng pin.,neutral,positive,8,0.375,True
+804,Supir gocar sumping ti luar kota ka jakarta kanggo milarian panumpang kanggo menangkeun poin.,neutral,negative,15,0.13333333333333333,True
+859,"Karak ge bieu nepi barangna, alus ning",positive,neutral,8,0.125,True
+705,Bosen pisan ningali runtah di ruas jalan kota palangkaraya,negative,positive,9,0.3333333333333333,True
+365,Mangga konfirmasi kanggo pangiriman ka alamat panarima nu bade dilakukeun dinten ieu atawa enjing kak hatur nuhun,neutral,negative,17,0.11764705882352941,True
+442,"Nasi uduk ieu aya di jalan rajiman sareng bukana ti sonten nepi wengi. Menuna sih cekap sederhana, ngan nasi uduk sareng rupi-rupi pelengkapna. Biasana abdi tuang nasi uduk ku hayam goreng sareng sambel, sambelna henteu lada teuing.",neutral,positive,44,0.13636363636363635,True
+108,Anw indomie kahiji kuring di 2018 wengi tadi geuning raoseun,positive,negative,10,0.2,True
+160,"Sahenteuna kartu internet kuring henteu tiasa dianggo sanaos kuota lokalna masih aya, kuring aya di lokasi aktivasi sareng kartu na oge parantos didaptarkeun",neutral,positive,24,0.08333333333333333,True
+367,Hypermart nuju masihan diskon 20% kanggo produk seger unggal dinten senen - kemis ku mandiri kartu hypermart,neutral,negative,18,0.1111111111111111,True
+674,"Arurang kuciwa pisan ku palayanan karyawan lion di gate a6 bandar udara cengkareng. Abdi diwadulan, barang rajet sareng kotor nepi di tujuan.",negative,positive,25,0.24,True

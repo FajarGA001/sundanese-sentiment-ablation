@@ -1,0 +1,6 @@
+model,epoch_valid_loss_min,valid_loss_min,train_loss_akhir,valid_loss_akhir,gap_akhir
+proposed,3,0.979,0.1038,1.8972,1.7934
+no_conv,11,0.8575,0.1426,1.6379,1.4953
+no_lstm,10,0.8687,0.111,1.0447,0.9336
+no_dense,5,0.8901,0.1033,1.9519,1.8486
+conv_conv,5,0.9538,0.1291,1.3139,1.1849
