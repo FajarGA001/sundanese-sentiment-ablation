@@ -47,7 +47,7 @@ Baseline mengungguli semua model neural. Semua model neural overfit, dan menghap
 - `analysis/`: ringkasan analisis dan gambar
 - `CATATAN_LANJUTAN.md`: keterbatasan dan ide skripsi
 
-Bobot model ada di arsip Zenodo: **[ISI DOI ZENODO]**
+Bobot model ada di arsip Zenodo: **https://doi.org/10.5281/zenodo.25700062**
 
 ## Lisensi dan pengakuan
 
