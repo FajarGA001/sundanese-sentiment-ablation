@@ -1,0 +1,5 @@
+layer,output_size,activation,params
+Embedding,100,-,306400
+BiLSTM,128,tanh/sigmoid,84992
+Dense,64,ReLU,8256
+Output,3,softmax,195

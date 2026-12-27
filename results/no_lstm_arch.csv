@@ -1,0 +1,5 @@
+layer,output_size,activation,params
+Embedding,100,-,306400
+Conv1D k=3,128,ReLU,38528
+Dense,64,ReLU,8256
+Output,3,softmax,195
